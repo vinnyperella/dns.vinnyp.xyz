@@ -29,9 +29,6 @@ const FAVICON_SVG = [
 
 // ---------- shared security headers (TLS/HSTS handled at nginx) ----------
 const SECURE = {
-  "x-content-type-options": "nosniff",
-  "referrer-policy": "no-referrer",
-  "x-frame-options": "deny",
   "content-security-policy": [
     "default-src 'none'",
     "style-src 'self' 'unsafe-inline'",
